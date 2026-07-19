@@ -233,7 +233,7 @@ export default function SCNJobsLanding() {
         transition: "background 0.4s ease, color 0.4s ease",
       }}
     >
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
 
         * { box-sizing: border-box; }
@@ -402,7 +402,7 @@ export default function SCNJobsLanding() {
 
         .spin-slow { animation: spin 22s linear infinite; }
         @keyframes spin { from { transform: rotate(0deg);} to { transform: rotate(360deg);} }
-      `}</style>
+      ` }} />
 
       {/* ---------------- NAV ---------------- */}
       <header
@@ -497,12 +497,12 @@ export default function SCNJobsLanding() {
             <Link href="/worker/register" style={{ color: pal.text, fontWeight: 600, fontSize: 15, textDecoration: "none" }}>Sign Up Free</Link>
           </div>
         )}
-        <style>{`
+        <style dangerouslySetInnerHTML={{ __html: `
           @media (max-width: 860px) {
             .nav-desktop { display: none !important; }
             .menu-toggle { display: flex !important; }
           }
-        `}</style>
+        ` }} />
       </header>
 
       {/* ---------------- HERO ---------------- */}
@@ -590,7 +590,7 @@ export default function SCNJobsLanding() {
             </div>
           </Reveal>
         </div>
-        <style>{`
+        <style dangerouslySetInnerHTML={{ __html: `
           @media (max-width: 900px) {
             .container > div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
           }
@@ -598,7 +598,7 @@ export default function SCNJobsLanding() {
             .search-row { flex-direction: column; }
             .search-row > div[style*="width: 1"] { display: none; }
           }
-        `}</style>
+        ` }} />
       </section>
 
       {/* ---------------- MARQUEE ---------------- */}
@@ -675,7 +675,7 @@ export default function SCNJobsLanding() {
             </Reveal>
           ))}
         </div>
-        <style>{`@media (max-width: 900px) { .jobs-grid { grid-template-columns: 1fr 1fr !important; } } @media (max-width: 620px) { .jobs-grid { grid-template-columns: 1fr !important; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 900px) { .jobs-grid { grid-template-columns: 1fr 1fr !important; } } @media (max-width: 620px) { .jobs-grid { grid-template-columns: 1fr !important; } }` }} />
       </section>
 
       {/* ---------------- INDUSTRIES ---------------- */}
@@ -710,7 +710,7 @@ export default function SCNJobsLanding() {
             );
           })}
         </div>
-        <style>{`@media (max-width: 900px) { .industries-grid { grid-template-columns: 1fr 1fr !important; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 900px) { .industries-grid { grid-template-columns: 1fr 1fr !important; } }` }} />
       </section>
 
       {/* ---------------- LOCATIONS ---------------- */}
@@ -742,7 +742,7 @@ export default function SCNJobsLanding() {
             </Reveal>
           ))}
         </div>
-        <style>{`@media (max-width: 760px) { .locations-grid { grid-template-columns: 1fr 1fr !important; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 760px) { .locations-grid { grid-template-columns: 1fr 1fr !important; } }` }} />
       </section>
 
       {/* ---------------- HOW IT WORKS ---------------- */}
@@ -770,7 +770,7 @@ export default function SCNJobsLanding() {
             ))}
           </div>
         </div>
-        <style>{`@media (max-width: 860px) { .steps-grid { grid-template-columns: 1fr 1fr !important; row-gap: 40px; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 860px) { .steps-grid { grid-template-columns: 1fr 1fr !important; row-gap: 40px; } }` }} />
       </section>
 
       {/* ---------------- STATS ---------------- */}
@@ -790,7 +790,7 @@ export default function SCNJobsLanding() {
             );
           })}
         </div>
-        <style>{`@media (max-width: 760px) { .stats-grid { grid-template-columns: 1fr 1fr !important; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 760px) { .stats-grid { grid-template-columns: 1fr 1fr !important; } }` }} />
       </section>
 
       {/* ---------------- TESTIMONIALS ---------------- */}
@@ -826,7 +826,7 @@ export default function SCNJobsLanding() {
             </Reveal>
           ))}
         </div>
-        <style>{`@media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr !important; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 900px) { .testi-grid { grid-template-columns: 1fr !important; } }` }} />
       </section>
 
       {/* ---------------- APP DOWNLOAD ---------------- */}
@@ -964,7 +964,7 @@ export default function SCNJobsLanding() {
             <p style={{ fontSize: 12.5, color: pal.textMuted }}>Made with care in India</p>
           </div>
         </div>
-        <style>{`@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr !important; row-gap: 32px; } }`}</style>
+        <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr 1fr !important; row-gap: 32px; } }` }} />
       </footer>
     </div>
   );
